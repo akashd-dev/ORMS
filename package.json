@@ -1,11 +1,10 @@
 {
   "name": "result-management-backend",
   "version": "1.0.0",
-  "type": "module",
   "description": "Polytechnic Result Management System",
   "main": "server.js",
   "scripts": {
-    "start": "node api/index.js",
+    "start": "node server.js",
     "dev": "nodemon server.js"
   },
   "dependencies": {
